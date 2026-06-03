@@ -1,0 +1,283 @@
+.wrapper {
+  width: 100%;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 40px;
+  background: #ffffff;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  color: #8f62d4;
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.logo small {
+  font-size: 7px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  margin-top: 2px;
+}
+
+.callBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  background: #8f62d4;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.callBtn:hover {
+  background: #6f43b8;
+}
+
+/* ---------- Offer banner ---------- */
+.banner {
+  text-align: center;
+  font-size: 13px;
+  color: #181c1c;
+  padding: 8px 16px;
+  background: linear-gradient(90deg, #d7efd0, #cfe9f5);
+}
+
+.banner s {
+  color: #6b7376;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 56px 64px;
+  background: #f1eafb;
+}
+
+.heroText {
+  max-width: 560px;
+}
+
+.heading {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #181c1c;
+}
+
+.subheading {
+  margin-top: 16px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #2f3737;
+}
+
+.accent {
+  color: #8f62d4;
+  font-weight: 600;
+}
+
+.heroImage {
+  width: 340px;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* ---------- Lead form ---------- */
+.formArea {
+  background: #ffffff;
+  padding: 48px 64px;
+  text-align: center;
+}
+
+.formTitle {
+  font-size: 24px;
+  font-weight: 700;
+  color: #181c1c;
+}
+
+.choices {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin: 20px 0 28px;
+}
+
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #181c1c;
+  cursor: pointer;
+}
+
+.choice input {
+  width: 18px;
+  height: 18px;
+  accent-color: #8f62d4;
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.field {
+  position: relative;
+  width: 260px;
+  text-align: left;
+}
+
+.fieldLabel {
+  position: absolute;
+  top: -9px;
+  left: 12px;
+  padding: 0 6px;
+  background: #ffffff;
+  font-size: 11px;
+  color: #6b7376;
+}
+
+.field input {
+  width: 100%;
+  height: 52px;
+  padding: 0 16px;
+  border: 1px solid #cdd3d3;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 15px;
+  color: #181c1c;
+}
+
+.field input:focus {
+  border-color: #8f62d4;
+  outline: none;
+}
+
+/* Phone field with +91 prefix */
+.phoneInput {
+  display: flex;
+  align-items: center;
+  height: 52px;
+  border: 1px solid #cdd3d3;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.prefix {
+  padding: 0 8px 0 16px;
+  color: #6b7376;
+  font-size: 15px;
+}
+
+.phoneInput input {
+  height: 100%;
+  border: none;
+  padding-left: 4px;
+}
+
+.submit {
+  height: 52px;
+  padding: 0 28px;
+  border: none;
+  border-radius: 8px;
+  background: #8f62d4;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.submit:hover {
+  background: #6f43b8;
+}
+
+.submit:disabled {
+  background: #cdb3ea;
+  cursor: not-allowed;
+}
+
+.consent {
+  width: 100%;
+  max-width: 620px;
+  margin: 4px auto 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  text-align: left;
+  font-size: 12px;
+  color: #6b7376;
+  cursor: pointer;
+}
+
+.consent input {
+  margin-top: 2px;
+  accent-color: #8f62d4;
+}
+
+.success {
+  max-width: 480px;
+  margin: 16px auto 0;
+  padding: 16px 20px;
+  border-radius: 10px;
+  background: #f0f9ff;
+  color: #181c1c;
+  font-weight: 500;
+}
+
+/* ---------- Mobile (small screens) ---------- */
+@media (max-width: 760px) {
+  .navbar {
+    padding: 16px 20px;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 32px 20px;
+  }
+
+  .heading {
+    font-size: 30px;
+  }
+
+  .heroImage {
+    width: 240px;
+    height: 240px;
+  }
+
+  .formArea {
+    padding: 32px 20px;
+  }
+
+  .form {
+    flex-direction: column;
+  }
+
+  .field {
+    width: 100%;
+  }
+
+  .submit {
+    width: 100%;
+  }
+}
