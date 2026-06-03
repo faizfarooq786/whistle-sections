@@ -1,0 +1,42 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.875rem;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #fdecec;
+  color: #d9534f;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.message {
+  font-size: 0.9375rem;
+  color: var(--color-muted);
+  max-width: 28rem;
+}
+
+.retry {
+  border: none;
+  background: var(--color-purple);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  padding: 0.6rem 1.5rem;
+  border-radius: 999px;
+  transition: background 0.18s ease;
+}
+
+.retry:hover {
+  background: var(--color-purple-dark);
+}
