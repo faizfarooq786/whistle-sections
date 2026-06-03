@@ -3,31 +3,19 @@ import Loader from '../common/Loader'
 import ErrorState from '../common/ErrorState'
 import styles from './FaqSection.module.css'
 
-// Shape of one FAQ entry.
 interface Faq {
   id: number
   question: string
   answer: string
 }
 
-// The FAQ content (aligner-specific) doesn't map to any public API, so it's
-// loaded from a local JSON file served from /public — fetched the same way,
-// so the loading and error states still apply.
 const FAQS_URL = '/data/faqs.json'
 
-/**
- * "Got Questions? We've got answers" — an accordion of FAQs.
- *
- * The interaction (Task C) is the expand/collapse accordion: clicking a
- * question opens its answer and closes any other open one.
- */
 export default function FaqSection() {
   const [faqs, setFaqs] = useState<Faq[]>([])
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
   const [reload, setReload] = useState(0)
-
-  // Which question is currently open (single-open accordion). null = all closed.
   const [openId, setOpenId] = useState<number | null>(null)
 
   useEffect(() => {

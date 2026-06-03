@@ -2,13 +2,7 @@ import { useState } from 'react'
 import type { FormEvent } from 'react'
 import styles from './HeroSection.module.css'
 
-/**
- * Hero section — top of the Whistle landing page.
- *
- * Recreates the navbar, the offer banner, the headline + hero image, and the
- * "Book a Free Scan" lead form. The form is interactive: a Yes/No toggle and
- * controlled inputs, with a small confirmation message on submit.
- */
+// Hero section — top of the Whistle landing page.
 export default function HeroSection() {
   const [hasConcern, setHasConcern] = useState<'yes' | 'no' | null>(null)
   const [fullName, setFullName] = useState('')

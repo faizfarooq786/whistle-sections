@@ -3,7 +3,6 @@ import Loader from '../common/Loader'
 import ErrorState from '../common/ErrorState'
 import styles from './HappySmilers.module.css'
 
-// Shape of the fields we use from the JSONPlaceholder /users response.
 interface User {
   id: number
   name: string
@@ -12,13 +11,6 @@ interface User {
 
 const USERS_URL = 'https://jsonplaceholder.typicode.com/users'
 
-/**
- * "Happy Smilers!" — testimonial ("happy-monial") cards.
- *
- * Data is fetched live from the JSONPlaceholder public API. Each user becomes a
- * happy-customer card; portraits use placeholder images sized to the Figma.
- * The card has a hover interaction (lift + the photo turns from B&W to colour).
- */
 export default function HappySmilers() {
   const [users, setUsers] = useState<User[]>([])
   const [loading, setLoading] = useState(true)

@@ -3,24 +3,16 @@ import Loader from '../common/Loader'
 import ErrorState from '../common/ErrorState'
 import styles from './ResultsSection.module.css'
 
-// Shape of the fields we use from the JSONPlaceholder /users response.
 interface User {
   id: number
   name: string
 }
 
 const USERS_URL = 'https://jsonplaceholder.typicode.com/users'
-
-// Concern labels shown on each card, in order (illustrative — the public API
-// doesn't provide orthodontic case details, so these label the fetched cases).
 const CONCERNS = ['Gaps', 'Crooked Teeth', 'Open Bite', 'Protruding Teeth']
 
-/**
- * "Results You'll Love" — a row of before/after case cards.
- *
- * The card list is driven by data fetched live from the JSONPlaceholder public
- * API; before/after photos use placeholder images sized to the Figma.
- */
+// "Results You'll Love" — a row of before/after case cards.
+
 export default function ResultsSection() {
   const [users, setUsers] = useState<User[]>([])
   const [loading, setLoading] = useState(true)
