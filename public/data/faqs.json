@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "question": "What are Aligners?",
+    "answer": "Aligners are clear, custom-made trays that fit snugly over your teeth and gradually move them into the right position. They are a virtually invisible, removable alternative to traditional metal braces."
+  },
+  {
+    "id": 2,
+    "question": "How do Aligners work?",
+    "answer": "Each set of aligners applies gentle, controlled pressure to shift your teeth a little at a time. You wear every set for about two weeks before moving to the next, following a plan mapped out by your orthodontist."
+  },
+  {
+    "id": 3,
+    "question": "Can any dentist do irregular teeth treatment?",
+    "answer": "Aligner treatment should be planned and supervised by a qualified orthodontist. At Whistle, every case is reviewed and monitored by expert orthodontists so your treatment stays safe and on track."
+  },
+  {
+    "id": 4,
+    "question": "Are there any restriction on eating or drinking?",
+    "answer": "Since aligners are removable, there are no food restrictions — simply take them out while you eat or drink anything other than water, then brush and pop them back in."
+  },
+  {
+    "id": 5,
+    "question": "How long does the treatment take?",
+    "answer": "Most treatments take between 6 and 12 months depending on the complexity of your case. Your orthodontist will share a personalised timeline after assessing your teeth."
+  }
+]
