@@ -1,0 +1,158 @@
+.section {
+  background: var(--color-bg);
+}
+
+.row {
+  list-style: none;
+  margin: 2.5rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.25rem;
+}
+
+/* ----- Card ----- */
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  aspect-ratio: 3 / 4;
+  padding: 0.9rem;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: linear-gradient(155deg, #c890e6 0%, #b46cd4 45%, #9a4ec6 100%);
+  outline: none;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+/* whistle wordmark, top-right */
+.logo {
+  align-self: flex-end;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.95rem;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  z-index: 2;
+}
+
+.logo small {
+  font-size: 0.4rem;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+  margin-top: 2px;
+}
+
+/* Portrait photo */
+.photoWrap {
+  position: relative;
+  flex: 1 1 auto;
+  margin-top: 0.6rem;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* B&W by default to match the design's monochrome portraits */
+  filter: grayscale(1);
+  transition:
+    filter 0.4s ease,
+    transform 0.4s ease;
+}
+
+/* Decorative quotation marks straddling the photo */
+.quote {
+  position: absolute;
+  z-index: 2;
+  color: #fff;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 3.25rem;
+  line-height: 1;
+  pointer-events: none;
+  text-shadow: 0 1px 6px rgba(76, 39, 110, 0.35);
+}
+
+.quoteOpen {
+  top: -0.4rem;
+  left: 0.3rem;
+}
+
+.quoteClose {
+  bottom: -1.4rem;
+  right: 0.4rem;
+}
+
+/* Bottom branding */
+.caption {
+  margin-top: 0.7rem;
+  color: #fff;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  font-weight: 800;
+  font-size: 1rem;
+  line-height: 1.05;
+  letter-spacing: 0.01em;
+}
+
+.brand span {
+  font-size: 0.55rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  margin-top: 0.15rem;
+  opacity: 0.95;
+}
+
+.name {
+  margin-top: 0.4rem;
+  font-size: 0.7rem;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+/* ----- Hover / focus interaction (Task C) ----- */
+.card:hover,
+.card:focus-visible {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(111, 67, 184, 0.3);
+}
+
+.card:hover .photo,
+.card:focus-visible .photo {
+  filter: grayscale(0);
+  transform: scale(1.05);
+}
+
+/* ----- Responsive ----- */
+@media (max-width: 900px) {
+  .row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .row {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 62%;
+    gap: 1rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 1rem;
+    margin-right: calc(-1 * clamp(1rem, 5vw, 6.25rem));
+  }
+
+  .card {
+    scroll-snap-align: start;
+  }
+}
