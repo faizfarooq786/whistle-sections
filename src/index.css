@@ -1,0 +1,89 @@
+/* ---------------------------------------------------------------
+   Global reset + design tokens
+   Colours/typography sampled from the Whistle Figma frame.
+---------------------------------------------------------------- */
+:root {
+  /* Brand */
+  --color-purple: #8f62d4; /* heading accent ("Got Questions?") */
+  --color-purple-card: #b46cd4; /* Happy Smilers card */
+  --color-purple-dark: #6f43b8;
+
+  /* Text */
+  --color-heading: #181c1c;
+  --color-text: #2f3737;
+  --color-muted: #6b7376;
+  --color-label: #8a9499;
+
+  /* Surfaces */
+  --color-bg: #ffffff;
+  --color-card-blue: #f0f9ff;
+  --color-divider: #c8d0d0;
+
+  /* Layout */
+  --max-width: 1240px;
+  --radius: 12px;
+  --radius-lg: 16px;
+
+  font-family: 'Poppins', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 320px;
+  background-color: var(--color-bg);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+/* Heading shared by every section */
+.section-title {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: var(--color-heading);
+  text-align: center;
+  letter-spacing: -0.01em;
+}
+
+/* Generic section wrapper: centred, padded, responsive */
+.section {
+  width: 100%;
+  padding: clamp(2.5rem, 6vw, 4.5rem) clamp(1rem, 5vw, 6.25rem);
+}
+
+.section-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
